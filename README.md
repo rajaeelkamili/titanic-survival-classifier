@@ -1,6 +1,6 @@
 # Titanic survival classifier
 
-Premier projet du parcours AI/ML — prédire si un passager du Titanic a survécu, à partir de ses caractéristiques (classe, sexe, âge, etc.).
+Prédire si un passager du Titanic a survécu, à partir de ses caractéristiques (classe, sexe, âge, etc.).
 
 ## Objectif
 
